@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NextGen Play Café</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="logo">NextGen Play Café</div>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#games">Games</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Welcome to NextGen Play Café</h1>
+        <p>Your ultimate Cyber & PlayStation gaming center!</p>
+        <a href="#services" class="btn">Explore Services</a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Us</h2>
+        <p>NextGen Play Café offers high-speed internet, top-notch PCs for work and study, and state-of-the-art PlayStation gaming for all ages. Enjoy a comfortable environment and exciting games!</p>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <h2>Our Services</h2>
+        <div class="services-container">
+            <div class="service-card">
+                <img src="https://cdn.pixabay.com/photo/2017/07/21/16/21/computer-2522167_1280.jpg" alt="Cyber Services">
+                <h3>Cyber Services</h3>
+                <p>High-speed internet, printing, scanning, and workstations for your productivity.</p>
+            </div>
+            <div class="service-card">
+                <img src="https://cdn.pixabay.com/photo/2017/02/01/20/26/playstation-2038391_1280.jpg" alt="PlayStation Gaming">
+                <h3>PlayStation Gaming</h3>
+                <p>Experience FIFA, Call of Duty, Need for Speed, Minecraft, and more on our latest consoles!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Games Section -->
+    <section id="games">
+        <h2>Popular Games</h2>
+        <div class="games-container" id="gamesContainer">
+            <!-- Games will load here via script.js -->
+        </div>
+    </section>
+
+<!-- Session Manager Section -->
+<section id="session">
+    <h2>Start Your Session</h2>
+    <div class="session-container">
+        <label for="stationSelect">Select Station:</label>
+        <select id="stationSelect">
+            <option value="PC1">PC 1</option>
+            <option value="PC2">PC 2</option>
+            <option value="PS1">PlayStation 1</option>
+            <option value="PS2">PlayStation 2</option>
+        </select>
+        <br><br>
+
+        <div id="gameSelectContainer">
+            <label for="gameSelect">Select Game:</label>
+            <select id="gameSelect">
+                <option value="FIFA 26">FIFA 26</option>
+                <option value="Call of Duty">Call of Duty</option>
+                <option value="Need for Speed">Need for Speed</option>
+                <option value="NBA 2K26">NBA 2K26</option>
+                <option value="Minecraft">Minecraft</option>
+            </select>
+        </div>
+
+        <br>
+        <button id="startStopBtn" class="btn">Start Session</button>
+        <p>Timer: <span id="timer">00:00:00</span></p>
+        <p>Cost: <span id="cost">0.00</span> Ksh</p>
+    </div>
+</section>
+<div id="gameImageContainer">
+    <img id="gameImage" src="" alt="Selected Game" style="width:150px; border-radius:10px; display:none;">
+</div>
+
+<section id="dashboard">
+    <h2>Cyber & PlayStation Dashboard</h2>
+
+    <div id="stationsContainer" class="stations-container">
+        <!-- PC & PS stations will appear here dynamically -->
+    </div>
+
+    <h3>Add New Game</h3>
+    <div class="add-game">
+        <input type="text" id="newGameName" placeholder="Game Name">
+        <input type="url" id="newGameImg" placeholder="Game Image URL">
+        <button id="addGameBtn" class="btn">Add Game</button>
+    </div>
+</section>
+
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Location: Nairobi, Kenya</p>
+        <p>Email: info@nextgenplaycafe.com</p>
+        <p>Phone: +254 119 956 447</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 NextGen Play Café. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
